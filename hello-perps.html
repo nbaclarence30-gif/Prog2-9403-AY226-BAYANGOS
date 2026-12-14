@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    /* I am make the background maroon, remove the default margin,
+       and center everything on the screen using display: grid */
+    body { background: maroon; margin: 0; height: 100vh; display: grid; place-items: center; }
+
+    /* I am make the first line yellow and large */
+    h1 { color: yellow; font-size: 6rem; text-align: center; margin: 0; }
+
+    /* I am make the second line white or gold and smaller */
+    h2 { color: white; font-size: 2rem; text-align: center; margin: 0; }
+  </style>
+</head>
+<body>
+  <div>
+    <!-- These stay empty. JavaScript will fill them in -->
+    <h1 id="line1"></h1>
+    <h2 id="line2"></h2>
+  </div>
+
+  <script>
+    // I put "HELLO PERPS!" inside the element with id "line1"
+        document.getElementById("line1").textContent = "HELLO PERPS!"
+        
+    // I put "Merry Christmas and Happy New Year" inside the element with id "line2"
+        document.getElementById("line2").textContent = "Merry Christmas and Happy New Year!"
+  </script>
+</body>
+</html>
